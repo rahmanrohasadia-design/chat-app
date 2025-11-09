@@ -10,7 +10,7 @@ class ChatPage extends StatefulWidget {
   final String receiverEmail;
   final String receiverID;
 
-   ChatPage({
+   const ChatPage({
     super.key,
     required this.receiverEmail,
     required this.receiverID,
@@ -85,7 +85,7 @@ class _ChatPageState extends State<ChatPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-       backgroundColor : Theme.of(context).colorScheme.background,
+       backgroundColor : Theme.of(context).colorScheme.surface,
        appBar: AppBar(
         centerTitle: true,
         title: Text(widget.receiverEmail),
